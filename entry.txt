@@ -1,0 +1,1 @@
+Your codebase has an 800-line function, 47 copy-pasted helpers, and TODOs older than the interns who wrote them — the only thing it ever refactors is your will to live.
